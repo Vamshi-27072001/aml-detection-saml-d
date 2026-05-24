@@ -1,0 +1,47 @@
+# --- Data (too large for GitHub) -------------------------------------------
+SAML-D.csv
+*.csv
+!outputs/metrics.csv
+!outputs/typology_recall.csv
+!outputs/triage_top100.csv
+
+# --- Generated artifacts (kept out of source) ------------------------------
+outputs/*.parquet
+outputs/features.parquet
+outputs/sample.parquet
+outputs/scored_test.parquet
+
+# Keep these committed so the repo shows the results without re-running:
+!outputs/*.png
+!outputs/model_card.md
+
+# Regenerable showcase image — committed copy lives in docs/, not outputs/
+outputs/linkedin_dashboard.png
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.python-version
+
+# --- Virtual environments --------------------------------------------------
+.venv/
+venv/
+env/
+
+# --- IDE / OS --------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Notebook checkpoints --------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Streamlit cache -------------------------------------------------------
+.streamlit/secrets.toml
+
+# --- Docs build helper output (PDFs are committed; tmp files are not) ------
+docs/__pycache__/

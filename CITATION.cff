@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: AML Detection System on SAML-D
+message: >-
+  If you use this software, please cite both the underlying SAML-D dataset
+  paper and this repository.
+type: software
+authors:
+  - family-names: "Golla"
+    given-names: "Vamshi Yadav"
+repository-code: "https://github.com/Vamshi-27072001/aml-detection-saml-d"
+url: "https://github.com/Vamshi-27072001/aml-detection-saml-d"
+license: MIT
+references:
+  - type: article
+    authors:
+      - family-names: Oztas
+        given-names: Berkan
+      - family-names: Cetinkaya
+        given-names: Deniz
+      - family-names: Adedoyin
+        given-names: Festus
+      - family-names: Budka
+        given-names: Marcin
+      - family-names: Dogan
+        given-names: Huseyin
+      - family-names: Aksu
+        given-names: Gokhan
+    title: >-
+      Enhancing Anti-Money Laundering: Development of a Synthetic Transaction
+      Monitoring Dataset
+    conference:
+      name: IEEE International Conference on e-Business Engineering (ICEBE)
+    year: 2023

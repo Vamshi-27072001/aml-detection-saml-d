@@ -1,0 +1,21 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+pyarrow>=15
+
+# ML
+scikit-learn>=1.4
+xgboost>=2.0
+lightgbm>=4.3
+shap>=0.45
+
+# Graph
+networkx>=3.2
+
+# Viz
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+
+# Dashboard
+streamlit>=1.32
